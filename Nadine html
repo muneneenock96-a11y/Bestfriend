@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Nadine 💙</title>
+  <style>
+    /* ===== BODY & CONTAINER ===== */
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000000 !important;
+      color: #f2f2f2 !important;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: auto;
+      padding: 30px;
+    }
+
+    /* ===== CARD ===== */
+    .card {
+      background: #111;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+      animation: fadeInCard 1.5s ease forwards;
+    }
+
+    @keyframes fadeInCard {
+      0% {opacity: 0; transform: translateY(50px);}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+
+    /* ===== TITLES ===== */
+    h1 {
+      text-align: center;
+      color: #ffffff;
+      font-size: 38px;
+      animation: fadeInTitle 2s ease forwards;
+    }
+
+    @keyframes fadeInTitle {
+      0% {opacity: 0; transform: translateY(-30px);}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+
+    h2 {
+      color: #cccccc;
+      margin-top: 30px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: slideUp 1s ease forwards;
+      animation-delay: 1s;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.7;
+      color: #e0e0e0;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: slideUp 1s ease forwards;
+      animation-delay: 1.2s;
+    }
+
+    /* ===== HIGHLIGHT MESSAGE ===== */
+    .highlight {
+      background: #1c1c1c;
+      padding: 18px;
+      border-left: 5px solid #ffffff;
+      border-radius: 10px;
+      margin: 25px 0;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 10px #ffffff30; }
+      50% { box-shadow: 0 0 20px #ffffff60; }
+      100% { box-shadow: 0 0 10px #ffffff30; }
+    }
+
+    /* ===== PROFILE INFO ===== */
+    .profile {
+      text-align: center;
+      margin: 25px 0;
+    }
+
+    .profile span {
+      display: block;
+      margin: 6px 0;
+      font-size: 17px;
+      color: #bfbfbf;
+      opacity: 0;
+      transform: translateY(10px);
+      animation: slideUp 1s ease forwards;
+    }
+
+    .profile span:nth-child(1) { animation-delay: 0.5s; }
+    .profile span:nth-child(2) { animation-delay: 0.6s; }
+    .profile span:nth-child(3) { animation-delay: 0.7s; }
+    .profile span:nth-child(4) { animation-delay: 0.8s; }
+    .profile span:nth-child(5) { animation-delay: 0.9s; }
+
+    /* ===== QUOTE ===== */
+    .quote {
+      text-align: center;
+      font-style: italic;
+      font-size: 20px;
+      margin: 30px 0;
+      color: #d9d9d9;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: slideUp 1s ease forwards;
+      animation-delay: 0.8s;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 16px;
+      color: #9e9e9e;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: slideUp 1s ease forwards;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes slideUp {
+      0% {opacity: 0; transform: translateY(20px);}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+
+    /* ===== MUSIC VISUALIZER ===== */
+    .music-bars {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .bar {
+      width: 8px;
+      height: 20px;
+      background: #ffffff;
+      margin: 0 4px;
+      animation: bounce 1s infinite ease-in-out;
+    }
+
+    .bar:nth-child(1) { animation-delay: 0s; }
+    .bar:nth-child(2) { animation-delay: 0.1s; }
+    .bar:nth-child(3) { animation-delay: 0.2s; }
+    .bar:nth-child(4) { animation-delay: 0.3s; }
+    .bar:nth-child(5) { animation-delay: 0.4s; }
+
+    @keyframes bounce {
+      0%, 100% { height: 20px; }
+      50% { height: 50px; }
+    }
+
+    /* ===== PLAY SONG BUTTON ===== */
+    .play-button {
+      display: block;
+      width: 200px;
+      margin: 20px auto;
+      padding: 12px;
+      text-align: center;
+      background: #4a90e2;
+      color: #ffffff;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .play-button:hover {
+      background: #357ABD;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="card">
+
+      <h1>For Nadine 🖤</h1>
+
+      <p class="quote">
+        “Best friends make life brighter, even on the darkest days.”
+      </p>
+
+      <div class="profile">
+        <span><strong>🎉 Age:</strong> Turning 16</span>
+        <span><strong>🎮 Hobby:</strong> Playing eFootball</span>
+        <span><strong>🎧 Loves:</strong> Listening to music</span>
+        <span><strong>🖤 Favorite Color:</strong> Black</span>
+        <span><strong>🎶 Favorite Song:</strong> “Leave The Door Open” – Bruno Mars</span>
+      </div>
+
+      <h2>✨ Why You’re Special</h2>
+      <p>
+        Nadine, having you as my best friend means more than words can explain.
+        You bring laughter, comfort, and positivity in the simplest ways.
+        You’re someone who makes moments feel lighter and memories unforgettable.
+      </p>
+
+      <div class="highlight">
+        Best bestie yet 🥰😘❤️ <br>
+        Love you sooo much.
+      </div>
+
+      <h2>📸 Our Friendship</h2>
+      <p>
+        From random conversations to shared laughs and interests, our friendship
+        is something I truly value. Whether it’s games, music, or just talking,
+        every moment matters.
+      </p>
+
+      <h2>💌 A Message Just for You</h2>
+      <p>
+        As you turn 16, I hope you keep smiling, dreaming, and being the amazing
+        person you are. Never forget how appreciated and important you are.
+        I’m always grateful to have you as my best friend.
+      </p>
+
+      <!-- Music visualizer -->
+      <div class="music-bars">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+
+      <!-- Play song button -->
+      <a class="play-button" href="https://www.youtube.com/watch?v=adLGHcj_fmA" target="_blank">
+        Play "Leave The Door Open"
+      </a>
+
+      <div class="footer">
+        — From @101blank thoughts 💙
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
